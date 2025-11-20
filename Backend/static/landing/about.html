@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - BrandInsight</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* About Page Specific Styles */
+        .about-hero {
+            padding: 160px 0 80px;
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+            text-align: center;
+        }
+
+        .about-hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .about-hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--darker);
+        }
+
+        .about-hero p {
+            font-size: 1.375rem;
+            color: var(--secondary);
+            line-height: 1.7;
+        }
+
+        .story-section {
+            padding: 6rem 0;
+            background: var(--white);
+        }
+
+        .story-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .story-text h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--darker);
+        }
+
+        .story-visual {
+            background: var(--primary-light);
+            border-radius: var(--border-radius-xl);
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+        }
+
+        .story-visual i {
+            font-size: 8rem;
+        }
+
+        .milestones {
+            padding: 6rem 0;
+            background: var(--light);
+        }
+
+        .milestone-timeline {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .milestone-timeline::before {
+            content: '';
+            position: absolute;
+            left: 30px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--primary);
+        }
+
+        .milestone-item {
+            display: flex;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .milestone-year {
+            width: 60px;
+            height: 60px;
+            background: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.125rem;
+            margin-right: 2rem;
+            flex-shrink: 0;
+            position: relative;
+            z-index: 2;
+        }
+
+        .milestone-content {
+            flex: 1;
+            background: var(--white);
+            padding: 2rem;
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--shadow);
+        }
+
+        .milestone-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--darker);
+        }
+
+        .team-section {
+            padding: 6rem 0;
+            background: var(--white);
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .team-member {
+            text-align: center;
+            background: var(--white);
+            padding: 3rem 2rem;
+            border-radius: var(--border-radius-xl);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: 1px solid var(--gray-light);
+        }
+
+        .team-member:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .member-avatar {
+            width: 120px;
+            height: 120px;
+            background: var(--primary-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 2.5rem;
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .member-name {
+            font-size: 1.375rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--darker);
+        }
+
+        .member-role {
+            color: var(--primary);
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .member-bio {
+            color: var(--secondary);
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        .values-section {
+            padding: 6rem 0;
+            background: var(--light);
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .value-card {
+            text-align: center;
+            padding: 3rem 2rem;
+            background: var(--white);
+            border-radius: var(--border-radius-xl);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .value-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--primary-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            transition: var(--transition);
+        }
+
+        .value-card:hover .value-icon {
+            background: var(--primary);
+            transform: scale(1.1);
+        }
+
+        .value-icon i {
+            font-size: 2rem;
+            color: var(--primary);
+            transition: var(--transition);
+        }
+
+        .value-card:hover .value-icon i {
+            color: var(--white);
+        }
+
+        .value-card h3 {
+            font-size: 1.375rem;
+            margin-bottom: 1rem;
+            color: var(--darker);
+        }
+
+        .value-card p {
+            color: var(--secondary);
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .stats-section {
+            padding: 6rem 0;
+            background: var(--white);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1.125rem;
+            color: var(--secondary);
+            font-weight: 600;
+        }
+
+        @media (max-width: 768px) {
+            .about-hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .story-content {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .milestone-timeline::before {
+                left: 25px;
+            }
+
+            .milestone-year {
+                width: 50px;
+                height: 50px;
+                margin-right: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-chart-network"></i>
+                <span>BrandInsight</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#features" class="nav-link">Features</a>
+                <a href="index.html#pricing" class="nav-link">Pricing</a>
+                <a href="index.html#resources" class="nav-link">Resources</a>
+                <a href="about.html" class="nav-link active">About</a>
+            </div>
+            <div class="nav-actions" id="navActions">
+                <a href="login.html" class="btn btn-secondary">Login</a>
+                <a href="login.html?action=signup" class="btn btn-primary">Get Started</a>
+            </div>
+            <div class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Hero Section -->
+    <section class="about-hero">
+        <div class="container">
+            <div class="about-hero-content">
+                <h1>About BrandInsight</h1>
+                <p>We're on a mission to democratize social media intelligence and empower businesses with data-driven insights that drive real growth.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="story-section">
+        <div class="container">
+            <div class="story-content">
+                <div class="story-text">
+                    <h2>Our Story</h2>
+                    <p>Founded in 2015, BrandInsight emerged from a simple observation: while large corporations had access to sophisticated social media intelligence tools, small and medium businesses were left with basic analytics that barely scratched the surface of what was possible.</p>
+                    <p>Our founders, a team of data scientists and marketing experts, saw an opportunity to bridge this gap. They envisioned a platform that would make enterprise-grade social intelligence accessible to businesses of all sizes, empowering them to make data-driven decisions that drive real business growth.</p>
+                    <p>Today, we process over 500 million social mentions daily, serving more than 15,000 companies worldwide. But our mission remains the same: to transform social data into actionable business intelligence.</p>
+                    <a href="index.html#contact" class="btn btn-primary">Get in Touch</a>
+                </div>
+                <!-- Replace the entire story-visual div with this: -->
+<div class="story-visual">
+    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="BrandInsight Team" style="width: 100%; height: 100%; object-fit: cover; border-radius: var(--border-radius-xl);">
+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Milestones Section -->
+    <section class="milestones">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Journey</h2>
+                <p class="section-subtitle">Key milestones in our growth and development</p>
+            </div>
+            <div class="milestone-timeline">
+                <div class="milestone-item">
+                    <div class="milestone-year">2015</div>
+                    <div class="milestone-content">
+                        <h3>Company Founded</h3>
+                        <p>BrandInsight was founded with a vision to democratize social media intelligence and make advanced analytics accessible to all businesses.</p>
+                    </div>
+                </div>
+                <div class="milestone-item">
+                    <div class="milestone-year">2017</div>
+                    <div class="milestone-content">
+                        <h3>First Major Funding</h3>
+                        <p>Secured $5M in Series A funding to expand our engineering team and accelerate product development.</p>
+                    </div>
+                </div>
+                <div class="milestone-item">
+                    <div class="milestone-year">2019</div>
+                    <div class="milestone-content">
+                        <h3>AI Integration</h3>
+                        <p>Launched our AI-powered sentiment analysis and trend detection features, setting new standards in social intelligence.</p>
+                    </div>
+                </div>
+                <div class="milestone-item">
+                    <div class="milestone-year">2021</div>
+                    <div class="milestone-content">
+                        <h3>Global Expansion</h3>
+                        <p>Expanded our services to Europe and Asia, establishing partnerships with leading agencies and enterprises.</p>
+                    </div>
+                </div>
+                <div class="milestone-item">
+                    <div class="milestone-year">2023</div>
+                    <div class="milestone-content">
+                        <h3>15,000+ Customers</h3>
+                        <p>Reached the milestone of serving over 15,000 companies worldwide, processing 500+ million mentions daily.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Meet Our Leadership</h2>
+                <p class="section-subtitle">The passionate team driving innovation at BrandInsight</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-avatar">SC</div>
+                    <div class="member-name">Sarah Chen</div>
+                    <div class="member-role">CEO & Co-Founder</div>
+                    <div class="member-bio">Former data scientist with 15+ years experience in social media analytics and machine learning.</div>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">MR</div>
+                    <div class="member-name">Michael Rodriguez</div>
+                    <div class="member-role">CTO & Co-Founder</div>
+                    <div class="member-bio">Expert in scalable architecture and real-time data processing with a passion for innovation.</div>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">EW</div>
+                    <div class="member-name">Emily Watson</div>
+                    <div class="member-role">Head of Product</div>
+                    <div class="member-bio">Product strategist with a track record of building user-centric SaaS platforms.</div>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">DJ</div>
+                    <div class="member-name">David Johnson</div>
+                    <div class="member-role">Head of Engineering</div>
+                    <div class="member-bio">Leads our engineering team in building robust, scalable solutions for social intelligence.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Values</h2>
+                <p class="section-subtitle">The principles that guide everything we do</p>
+            </div>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Customer Success</h3>
+                    <p>We measure our success by our customers' achievements and are committed to helping them reach their goals.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Data Integrity</h3>
+                    <p>We maintain the highest standards of data accuracy, security, and ethical data handling practices.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Innovation</h3>
+                    <p>We continuously push the boundaries of what's possible in social intelligence and data analytics.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Transparency</h3>
+                    <p>We believe in open communication, honest relationships, and clear, understandable insights.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">By The Numbers</h2>
+                <p class="section-subtitle">Our impact and reach in the social intelligence space</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">15K+</div>
+                    <div class="stat-label">Companies Served</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">500M+</div>
+                    <div class="stat-label">Daily Mentions</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">99.9%</div>
+                    <div class="stat-label">Platform Uptime</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Team Members</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Join Thousands of Data-Driven Companies?</h2>
+                <p>Start your journey with BrandInsight today and transform how you understand your social presence.</p>
+                <div class="cta-actions">
+                    <a href="login.html?action=signup" class="btn btn-primary btn-large">Start Free Trial</a>
+                    <a href="index.html#contact" class="btn btn-outline btn-large">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-chart-network"></i>
+                        <span>BrandInsight</span>
+                    </div>
+                    <p>Enterprise social media intelligence platform for data-driven decisions.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="index.html#features">Features</a></li>
+                        <li><a href="index.html#solutions">Solutions</a></li>
+                        <li><a href="index.html#pricing">Pricing</a></li>
+                        <li><a href="index.html#integrations">Integrations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="index.html#resources">Blog</a></li>
+                        <li><a href="#">Case Studies</a></li>
+                        <li><a href="#">Webinars</a></li>
+                        <li><a href="#">Documentation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                        <li><a href="#">Partners</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>hello@brandinsight.com</li>
+                        <li>+1 (555) 123-4567</li>
+                        <li>San Francisco, CA</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 BrandInsight. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

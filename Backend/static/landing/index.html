@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrandInsight - Social Media Intelligence Platform</title>
+    <link rel="stylesheet" href="/static/landing/styles/main.css">
+    <link rel="stylesheet" href="/static/landing/styles/components.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-chart-network"></i>
+                <span>BrandInsight</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#resources" class="nav-link">Resources</a>
+                <a href="#solutions" class="nav-link">Solutions</a>
+                <a href="#company" class="nav-link">Company</a>
+                <a href="/static/landing/about.html" class="nav-link">About Us</a>
+            </div>
+            <div class="nav-actions" id="navActions">
+                <a href="/static/landing/login.html" class="btn btn-secondary">Login</a>
+                <a href="/static/landing/login.html?action=signup" class="btn btn-primary">Get Started</a>
+            </div>
+            <div class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span>Trusted by 15,000+ companies worldwide</span>
+                </div>
+                <h1 class="hero-title">
+                    Transform Social Data Into <span class="gradient-text">Business Intelligence</span>
+                </h1>
+                <p class="hero-description">
+                    BrandInsight delivers enterprise-grade social media analytics to help you understand customer
+                    sentiment, track brand performance, and make data-driven decisions.
+                </p>
+                <div class="hero-actions">
+                    <!-- UPDATED: Added ?action=signup parameter -->
+                    <a href="/static/landing/login.html?action=signup" class="btn btn-primary btn-large">
+                        Start Free Trial
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#" class="btn btn-outline btn-large">
+                        <i class="fas fa-play-circle"></i>
+                        Watch Demo
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number" data-count="98">0</div>
+                        <div class="stat-label">Customer Satisfaction</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-count="24">0</div>
+                        <div class="stat-label">/7 Support</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-count="500">0</div>
+                        <div class="stat-label">Million Mentions Daily</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="dashboard-preview">
+                    <div class="dashboard-header">
+                        <div class="dashboard-tabs">
+                            <span class="tab active">Overview</span>
+                            <span class="tab">Mentions</span>
+                            <span class="tab">Sentiment</span>
+                            <span class="tab">Reports</span>
+                        </div>
+                    </div>
+                    <div class="dashboard-content">
+                        <div class="metric-cards">
+                            <div class="metric-card">
+                                <div class="metric-value">24.5K</div>
+                                <div class="metric-label">Total Mentions</div>
+                                <div class="metric-change positive">+12.5%</div>
+                            </div>
+                            <div class="metric-card">
+                                <div class="metric-value">4.8%</div>
+                                <div class="metric-label">Engagement Rate</div>
+                                <div class="metric-change positive">+2.3%</div>
+                            </div>
+                            <div class="metric-card">
+                                <div class="metric-value">72%</div>
+                                <div class="metric-label">Positive Sentiment</div>
+                                <div class="metric-change negative">-5.2%</div>
+                            </div>
+                        </div>
+                        <div class="chart-placeholder">
+                            <div class="chart-bars">
+                                <div class="bar" style="height: 60%"></div>
+                                <div class="bar" style="height: 80%"></div>
+                                <div class="bar" style="height: 45%"></div>
+                                <div class="bar" style="height: 90%"></div>
+                                <div class="bar" style="height: 70%"></div>
+                                <div class="bar" style="height: 85%"></div>
+                                <div class="bar" style="height: 55%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clients Section -->
+    <section class="clients">
+        <div class="container">
+            <p class="clients-label">Trusted by industry leaders</p>
+            <div class="clients-grid">
+                <div class="client-logo">Microsoft</div>
+                <div class="client-logo">Nike</div>
+                <div class="client-logo">Coca-Cola</div>
+                <div class="client-logo">Amazon</div>
+                <div class="client-logo">Spotify</div>
+                <div class="client-logo">Airbnb</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Enterprise-Grade Social Intelligence</h2>
+                <p class="section-subtitle">Comprehensive tools to monitor, analyze, and optimize your social media
+                    presence</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Advanced Mention Tracking</h3>
+                    <p>Monitor brand mentions across social platforms, news sites, blogs, and forums in real-time with
+                        AI-powered filtering.</p>
+                    <ul class="feature-list">
+                        <li>Real-time monitoring</li>
+                        <li>AI-powered filtering</li>
+                        <li>Competitor tracking</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Sentiment Analysis</h3>
+                    <p>Understand customer emotions with our advanced NLP technology that analyzes tone and context
+                        across all mentions.</p>
+                    <ul class="feature-list">
+                        <li>Emotion detection</li>
+                        <li>Context analysis</li>
+                        <li>Trend identification</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Audience Insights</h3>
+                    <p>Deep dive into your audience demographics, interests, and behavior patterns to optimize your
+                        targeting strategy.</p>
+                    <ul class="feature-list">
+                        <li>Demographic analysis</li>
+                        <li>Interest mapping</li>
+                        <li>Behavior patterns</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-flag"></i>
+                    </div>
+                    <h3>Competitive Intelligence</h3>
+                    <p>Benchmark your performance against competitors and identify market opportunities with detailed
+                        comparative analysis.</p>
+                    <ul class="feature-list">
+                        <li>Market positioning</li>
+                        <li>Share of voice</li>
+                        <li>Opportunity analysis</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <h3>Real-time Alerts</h3>
+                    <p>Get instant notifications for critical mentions, sentiment shifts, and emerging trends that
+                        require immediate attention.</p>
+                    <ul class="feature-list">
+                        <li>Custom thresholds</li>
+                        <li>Multi-channel alerts</li>
+                        <li>Crisis detection</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-chart-line"></i>
+                    </div>
+                    <h3>Custom Reporting</h3>
+                    <p>Create and share beautiful, insightful reports with drag-and-drop simplicity and automated
+                        scheduling.</p>
+                    <ul class="feature-list">
+                        <li>Drag-and-drop builder</li>
+                        <li>Automated scheduling</li>
+                        <li>White-label options</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Solutions Section - Clean Grid Layout -->
+    <section class="solutions" id="solutions">
+        <div class="container">
+            <div class="solutions-header">
+                <h2 class="section-title">Solutions for Every Team</h2>
+                <p class="section-subtitle">The best solution to meet the specific needs of your organization</p>
+            </div>
+
+            <div class="solutions-grid">
+                <!-- Marketing Solution -->
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3>Drive Marketing ROI with Social Intelligence</h3>
+                    <p>Measure campaign performance, understand audience sentiment, and optimize your marketing strategy
+                        with real-time social data.</p>
+                    <ul class="solution-features">
+                        <li>Campaign performance tracking</li>
+                        <li>Influencer identification</li>
+                        <li>Content optimization insights</li>
+                        <li>ROI measurement</li>
+                    </ul>
+                    <a href="/static/landing/login.html?action=signup" class="btn btn-outline">Learn More</a>
+                </div>
+
+                <!-- PR Solution -->
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Protect and Enhance Your Brand Reputation</h3>
+                    <p>Monitor brand mentions, track sentiment shifts, and respond to crises before they escalate with
+                        real-time alerts.</p>
+                    <ul class="solution-features">
+                        <li>Crisis detection and management</li>
+                        <li>Sentiment trend analysis</li>
+                        <li>Media monitoring</li>
+                        <li>Reputation scoring</li>
+                    </ul>
+                    <a href="/static/landing/login.html?action=signup" class="btn btn-outline">Learn More</a>
+                </div>
+
+                <!-- Research Solution -->
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Uncover Market Insights and Trends</h3>
+                    <p>Identify emerging trends, understand consumer behavior, and gain competitive intelligence with
+                        comprehensive market research tools.</p>
+                    <ul class="solution-features">
+                        <li>Trend identification and analysis</li>
+                        <li>Consumer behavior insights</li>
+                        <li>Competitive benchmarking</li>
+                        <li>Market opportunity mapping</li>
+                    </ul>
+                    <a href="/static/landing/login.html?action=signup" class="btn btn-outline">Learn More</a>
+                </div>
+
+                <!-- Agency Solution -->
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Scale Your Agency with Powerful Insights</h3>
+                    <p>Deliver exceptional value to clients with white-label reporting, multi-client management, and
+                        actionable insights that drive results.</p>
+                    <ul class="solution-features">
+                        <li>White-label reporting</li>
+                        <li>Multi-client dashboard</li>
+                        <li>Automated insights</li>
+                        <li>Client performance benchmarking</li>
+                    </ul>
+                    <a href="/static/landing/login.html?action=signup" class="btn btn-outline">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="use-cases">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Trusted Across Industries</h2>
+                <p class="section-subtitle">See how different teams use BrandInsight</p>
+            </div>
+            <div class="use-cases-grid">
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <h4>Retail & E-commerce</h4>
+                    <p>Monitor brand sentiment, track product launches, and understand customer preferences.</p>
+                </div>
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <h4>Financial Services</h4>
+                    <p>Compliance monitoring, brand reputation management, and market trend analysis.</p>
+                </div>
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h4>Healthcare</h4>
+                    <p>Patient sentiment tracking, brand perception, and competitive intelligence.</p>
+                </div>
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h4>Travel & Hospitality</h4>
+                    <p>Customer experience monitoring, crisis management, and competitive benchmarking.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Add this after Features section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Flexible Plans for Every Business</h2>
+                <p class="section-subtitle">Start with a free trial, no credit card required</p>
+            </div>
+            <div class="pricing-toggle">
+                <span>Monthly</span>
+                <label class="toggle-switch">
+                    <input type="checkbox" id="billingToggle">
+                    <span class="slider"></span>
+                </label>
+                <span>Annual <span class="discount-badge">Save 20%</span></span>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Starter</h3>
+                        <p>Perfect for small businesses</p>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">99</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 5,000 monthly mentions</li>
+                        <li><i class="fas fa-check"></i> 3 social accounts</li>
+                        <li><i class="fas fa-check"></i> Basic sentiment analysis</li>
+                        <li><i class="fas fa-check"></i> 30-day data retention</li>
+                        <li><i class="fas fa-times"></i> Competitor tracking</li>
+                        <li><i class="fas fa-times"></i> Advanced reporting</li>
+                    </ul>
+                    <a href="/static/landing/login.html?action=signup&plan=starter"
+                        class="btn btn-outline btn-large">Start Free
+                        Trial</a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Professional</h3>
+                        <p>For growing teams</p>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">299</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 50,000 monthly mentions</li>
+                        <li><i class="fas fa-check"></i> 10 social accounts</li>
+                        <li><i class="fas fa-check"></i> Advanced sentiment analysis</li>
+                        <li><i class="fas fa-check"></i> 1-year data retention</li>
+                        <li><i class="fas fa-check"></i> 3 competitor tracks</li>
+                        <li><i class="fas fa-check"></i> Custom reporting</li>
+                    </ul>
+                    <a href="/static/landing/login.html?action=signup&plan=professional"
+                        class="btn btn-primary btn-large">Start Free
+                        Trial</a>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <p>For large organizations</p>
+                        <div class="price">
+                            <span class="amount">Custom</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Unlimited mentions</li>
+                        <li><i class="fas fa-check"></i> Unlimited social accounts</li>
+                        <li><i class="fas fa-check"></i> AI-powered insights</li>
+                        <li><i class="fas fa-check"></i> Unlimited data retention</li>
+                        <li><i class="fas fa-check"></i> Unlimited competitors</li>
+                        <li><i class="fas fa-check"></i> White-label reporting</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline btn-large">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="testimonials-header">
+                <h2 class="section-title">Trusted by Global Brands</h2>
+                <p class="section-subtitle">See how industry leaders leverage BrandInsight to drive business growth</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"BrandInsight has transformed how we understand our customers. The sentiment analysis alone
+                            has helped us improve customer satisfaction by 35%."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SC</div>
+                        <div class="author-info">
+                            <h4>Sarah Chen</h4>
+                            <p>Director of Marketing, TechGlobal</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"The competitive intelligence features give us a significant advantage in the market. We can
+                            now anticipate trends and act faster than our competitors."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MR</div>
+                        <div class="author-info">
+                            <h4>Michael Rodriguez</h4>
+                            <p>Head of Strategy, InnovateCorp</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"As an agency, BrandInsight allows us to provide clients with insights they can't get
+                            anywhere else. It's become our secret weapon for client retention."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">EW</div>
+                        <div class="author-info">
+                            <h4>Emily Watson</h4>
+                            <p>CEO, DigitalFirst Agency</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="company" id="company">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Trusted by Data-Driven Teams</h2>
+                <p class="section-subtitle">We're on a mission to make social intelligence accessible to every business
+                </p>
+            </div>
+            <div class="company-stats">
+                <div class="company-stat">
+                    <div class="stat-number">15K+</div>
+                    <div class="stat-label">Companies</div>
+                </div>
+                <div class="company-stat">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Customer Satisfaction</div>
+                </div>
+                <div class="company-stat">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Support</div>
+                </div>
+                <div class="company-stat">
+                    <div class="stat-number">500M+</div>
+                    <div class="stat-label">Daily Mentions</div>
+                </div>
+            </div>
+            <div class="company-content">
+                <div class="company-text">
+                    <h3>Our Story</h3>
+                    <p>Founded in 2015, BrandInsight emerged from the need for better social media intelligence tools
+                        that go beyond basic metrics. We believe every company deserves access to enterprise-grade
+                        social intelligence.</p>
+                    <p>Today, we process over 500 million social mentions daily, helping businesses of all sizes make
+                        data-driven decisions and build stronger customer relationships.</p>
+                    <a href="/static/landing/about.html" class="btn btn-primary">Learn More About Us</a>
+                </div>
+                <div class="company-visual">
+                    <div class="office-image">
+                        <!-- Placeholder for office image -->
+                        <div
+                            style="background: var(--primary-light); height: 300px; border-radius: var(--border-radius-lg); display: flex; align-items: center; justify-content: center; color: var(--primary);">
+                            <i class="fas fa-building" style="font-size: 4rem;"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="integrations">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Seamless Integrations</h2>
+                <p class="section-subtitle">Connect with your favorite tools and platforms</p>
+            </div>
+            <div class="integrations-grid">
+                <div class="integration-logo">
+                    <i class="fab fa-google"></i>
+                    <span>Google Analytics</span>
+                </div>
+                <div class="integration-logo">
+                    <i class="fab fa-slack"></i>
+                    <span>Slack</span>
+                </div>
+                <div class="integration-logo">
+                    <i class="fab fa-salesforce"></i>
+                    <span>Salesforce</span>
+                </div>
+                <div class="integration-logo">
+                    <i class="fab fa-microsoft"></i>
+                    <span>Power BI</span>
+                </div>
+                <div class="integration-logo">
+                    <i class="fab fa-hubspot"></i>
+                    <span>HubSpot</span>
+                </div>
+                <div class="integration-logo">
+                    <i class="fas fa-puzzle-piece"></i>
+                    <span>Zapier</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="resources" id="resources">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Latest Insights</h2>
+                <p class="section-subtitle">Learn from our experts and industry trends</p>
+            </div>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                            alt="Social Media Trends">
+                    </div>
+                    <div class="resource-content">
+                        <span class="resource-category">Trends</span>
+                        <h4>Top Social Media Trends for 2024</h4>
+                        <p>Discover the emerging trends that will shape social media marketing in the coming year.</p>
+                        <a href="#" class="resource-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                            alt="Case Study">
+                    </div>
+                    <div class="resource-content">
+                        <span class="resource-category">Case Study</span>
+                        <h4>How TechGlobal Increased ROI by 240%</h4>
+                        <p>Learn how this tech company leveraged social intelligence to drive business growth.</p>
+                        <a href="#" class="resource-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-image">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                            alt="Guide">
+                    </div>
+                    <div class="resource-content">
+                        <span class="resource-category">Guide</span>
+                        <h4>Complete Guide to Social Media Crisis Management</h4>
+                        <p>Learn how to detect and manage social media crises before they escalate.</p>
+                        <a href="#" class="resource-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Everything you need to know about BrandInsight</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>How long is the free trial?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our free trial lasts for 14 days and includes full access to all features of the Professional
+                            plan. No credit card required to start.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Can I change plans later?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, you can upgrade, downgrade, or cancel your plan at any time. Changes take effect at the
+                            start of your next billing cycle.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>What social networks do you monitor?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We monitor all major social networks including Twitter, Facebook, Instagram, LinkedIn,
+                            YouTube, Reddit, and news sites, blogs, and forums.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Do you offer enterprise solutions?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we offer custom enterprise solutions with dedicated support, custom integrations, and
+                            advanced features. Contact our sales team for details.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <p>Have questions? Our team is here to help you get the most out of BrandInsight.</p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p>hello@brandinsight.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Visit Us</h4>
+                                <p>San Francisco, CA</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Company">
+                        </div>
+                        <div class="form-group">
+                            <select class="form-control" required>
+                                <option value="">I'm interested in...</option>
+                                <option value="demo">Product Demo</option>
+                                <option value="pricing">Pricing</option>
+                                <option value="enterprise">Enterprise Solution</option>
+                                <option value="partnership">Partnership</option>
+                                <option value="support">Support</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" rows="4" placeholder="Your Message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Transform Your Social Intelligence?</h2>
+                <p>Join thousands of companies using BrandInsight to make data-driven decisions and drive business
+                    growth.</p>
+                <div class="cta-actions">
+                    <!-- UPDATED: Added ?action=signup parameter -->
+                    <a href="/static/landing/login.html?action=signup" class="btn btn-primary btn-large">Start Your Free
+                        Trial</a>
+                    <a href="#contact" class="btn btn-outline btn-large">Schedule a Demo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-chart-network"></i>
+                        <span>BrandInsight</span>
+                    </div>
+                    <p>Enterprise social media intelligence platform for data-driven decisions.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#solutions">Solutions</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#">Integrations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Case Studies</a></li>
+                        <li><a href="#">Webinars</a></li>
+                        <li><a href="#">Documentation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="/static/landing/about.html">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Partners</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>hello@brandinsight.com</li>
+                        <li>+1 (555) 123-4567</li>
+                        <li>San Francisco, CA</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 BrandInsight. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/static/landing/js/main.js"></script>
+</body>
+
+</html>
